@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>
+            Rolling Dice in JS
+        </title>
+        <style>
+            body{
+                text-align: center;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                #dice{
+                   font-size: 320px;
+                }
+                #dice:Hover{
+                    cursor: pointer;
+                }
+            }
+        </style>
+        </head>
+    <body>
+        <div>
+            Click on the dice
+        </div>
+        <div id="dice" onclick="stopstart()"></div>
+        <script>
+           var dice;
+           var dices=["&#9856", "&#9857", "&#9858", "&#9859", "&#9860", "&#9861"];
+           var stopped= "true";
+           var t;
+           function change(){
+            var random= Math.floor(Math.random()*6);
+            dice.innerHTML= dices[random];
+           }
+           function stopstart(){
+            
+           }
+        </script>
+    </body>
+</html>
